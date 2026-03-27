@@ -11,4 +11,8 @@ def test_funcao_valida():
 def test_funcao_valida_pedido_item_pedido_invalidado():
     assert validar_pedido("",6, 8) == "Item inválido"
 
-''
+def test_funcao_validar_pedido_invalida():
+    assert validar_pedido("",0,0) == "Sem valor."
+
+def test_funcao_validar_pedido_qnt_invalido():
+    assert validar_pedido("Pão de Queijo", 0, 4) == "Item inválido"
